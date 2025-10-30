@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budisans</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background Particles -->
+    <div class="particles-container">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Budisans</div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#works" class="nav-link" data-section="works">Works</a>
+                <a href="#links" class="nav-link" data-section="links">Links</a>
+            </div>
+            <button class="music-toggle" id="musicToggle">
+                <i class="fas fa-music"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section active">
+        <div class="container">
+            <div class="hero-content">
+                <div class="profile-container">
+                    <div class="profile-image">
+                        <div class="profile-glow"></div>
+                        <div class="profile-icon">✨</div>
+                    </div>
+                </div>
+                
+                <h1 class="hero-title animate-fade-in-up">
+                    Welcome Everyone
+                </h1>
+                
+                <div class="hero-tagline">
+                    <span id="typewriter"></span>
+                    <span class="cursor-blink">|</span>
+                </div>
+                
+                <div class="hero-buttons animate-fade-in-up">
+                    <button class="btn btn-outline" onclick="scrollToSection('works')">
+                        Explore My Works
+                    </button>
+                    <button class="btn btn-primary" onclick="scrollToSection('links')">
+                        Connect With Me
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Works Section -->
+    <section id="works" class="section">
+        <div class="container">
+            <h2 class="section-title animate-fade-in-up">My Creations</h2>
+            
+            <div class="poems-grid">
+                <div class="poem-card animate-slide-up" data-animation="slide-up">
+                    <h3 class="poem-title">Creation 1</h3>
+                    <p class="poem-content">
+                        In the quiet dawn, where dreams linger,<br>
+                        I find myself between sleep and waking.<br>
+                        The world breathes softly around me,<br>
+                        and I am grateful for this moment of peace.
+                    </p>
+                    <div class="poem-hint">Click To Read Full →</div>
+                </div>
+
+                <div class="poem-card animate-fade-in" data-animation="fade">
+                    <h3 class="poem-title">Creation 2</h3>
+                    <p class="poem-content">
+                        City lights dance on wet pavement,<br>
+                        Each reflection tells a story.<br>
+                        We are all just passing through,<br>
+                        Leaving footprints in the rain.
+                    </p>
+                    <div class="poem-hint">Click To Read Full →</div>
+                </div>
+
+                <div class="poem-card animate-parallax" data-animation="parallax">
+                    <h3 class="poem-title">Creation 3</h3>
+                    <p class="poem-content">
+                        In pixels and code, I find my voice,<br>
+                        A ghost in the machine, alive and well.<br>
+                        We are the generation that lives between worlds,<br>
+                        Both real and imagined, here and everywhere.
+                    </p>
+                    <div class="poem-hint">Click To Read Full →</div>
+                </div>
+
+                <div class="poem-card animate-reveal" data-animation="reveal">
+                    <h3 class="poem-title">Creation 4</h3>
+                    <p class="poem-content">
+                        Steam rises from my cup like thoughts,<br>
+                        Each sip a meditation on the present.<br>
+                        The barista smiles, knowing my order,<br>
+                        In this small cafe, I am home.
+                    </p>
+                    <div class="poem-hint">Click To Read Full →</div>
+                </div>
+
+                <div class="poem-card animate-slide-up" data-animation="slide-up">
+                    <h3 class="poem-title">Creation 5</h3>
+                    <p class="poem-content">
+                        When the world sleeps, I create,<br>
+                        Words flowing like moonlight through my window.<br>
+                        These quiet hours are my sanctuary,<br>
+                        Where my truest self emerges.
+                    </p>
+                    <div class="poem-hint">Click To Read Full →</div>
+                </div>
+
+                <div class="poem-card animate-fade-in" data-animation="fade">
+                    <h3 class="poem-title">Creation 6</h3>
+                    <p class="poem-content">
+                        Waves crash against the shore of my mind,<br>
+                        Each tide bringing new inspiration.<br>
+                        I am vast and deep like the sea,<br>
+                        Full of mysteries yet to be discovered.
+                    </p>
+                    <div class="poem-hint">Click To Read Full →</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Links Section -->
+    <section id="links" class="section">
+        <div class="container">
+            <h2 class="section-title animate-fade-in-up">Connect With Me</h2>
+            
+            <div class="links-grid">
+                <a href="https://instagram.com" target="_blank" class="link-card animate-fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="link-icon instagram-gradient">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3 class="link-title">Instagram</h3>
+                    <p class="link-hint">Follow me →</p>
+                </a>
+
+                <a href="https://tiktok.com" target="_blank" class="link-card animate-fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="link-icon tiktok-gradient">
+                        <i class="fab fa-tiktok"></i>
+                    </div>
+                    <h3 class="link-title">TikTok</h3>
+                    <p class="link-hint">Follow me →</p>
+                </a>
+
+                <a href="https://youtube.com" target="_blank" class="link-card animate-fade-in-up" style="animation-delay: 0.3s;">
+                    <div class="link-icon youtube-gradient">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3 class="link-title">YouTube</h3>
+                    <p class="link-hint">Subscribe →</p>
+                </a>
+
+
+
+
+                <a href="https://lynk.id" target="_blank" class="link-card animate-fade-in-up" style="animation-delay: 0.6s;">
+                    <div class="link-icon lynk-gradient">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3 class="link-title">Lynk.id</h3>
+                    <p class="link-hint">Connect →</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Poem Modal -->
+    <div class="poem-modal" id="poemModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closePoemModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <h3 class="modal-title" id="modalTitle"></h3>
+            <div class="modal-poem-content" id="modalPoemContent"></div>
+        </div>
+    </div>
+
+    <!-- Audio Element for Background Music -->
+    <audio id="backgroundMusic" loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
